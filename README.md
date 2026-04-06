@@ -2,6 +2,17 @@
 
 This project is a dynamic property management web application developed using PHP, HTML, CSS, and JavaScript.
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Property Listings
+![Listings](screenshots/listings.png)
+
+### Admin Panel (CRUD Operations)
+![Admin Panel](screenshots/menu_adding_propertypng.png)
+
 ## 🚀 Features
 - Add, edit, and delete property listings (CRUD functionality)
 - Admin/vendor management
