@@ -8,7 +8,7 @@ This project is a dynamic property management web application developed using PH
 ![Homepage](screenshots/homepage.png)
 
 ### Property Listings
-![Listings](screenshots/listings.png)
+![Listings](screenshots/listing.png)
 
 ### Admin Panel (CRUD Operations)
 ![Admin Panel](screenshots/menu_adding_propertypng.png)
